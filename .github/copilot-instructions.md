@@ -114,7 +114,8 @@ Since this project is discontinued, the typical workflow for any historical refe
 
 ## Coding Conventions
 
-- **Object Pascal style** — follow standard Delphi 7 conventions: `begin`/`end` blocks, `PascalCase` for types and methods, `TPrefix` for types, `F` prefix for private fields.
+- **Object Pascal style** — match the existing style of `USS.pas` rather than general Delphi naming rules: component names keep their short type prefixes and original casing (`btnpesquisar`, `BBtnCancel1`, `MniOpen`, `Rb1`), and handlers are named after them (`btnpesquisarClick`).
+- **Encoding** — `USS.pas` is Windows-1252, not UTF-8; a UTF-8 rewrite corrupts every accented Portuguese literal. `USS.dfm` is ASCII and escapes non-ASCII as `#nnn`; keep that form.
 - **Single-unit design** — all form logic stays in `USS.pas`; avoid splitting into multiple units unless absolutely necessary.
 - **Portuguese identifiers** — many variable names and UI labels are in Portuguese (e.g. `btnpesquisar`, `grpmecanismo`, `lblpaginainicial`). Preserve this convention for consistency.
 - **No external dependencies beyond Delphi 7 standard library, IEParser, and Indy** — do not introduce new component packages.
