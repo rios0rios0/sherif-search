@@ -5,7 +5,7 @@ description: "Review pull requests and diffs in sherif-search — the preserved 
 
 # Code review — `sherif-search`
 
-`sherif-search` queries Google, Yahoo, Bing, Baidu, Lycos and Amfibi, filters by domain and language, and extracts result links. Almost all of it lives in one ~1100-line unit, `USS.pas`, with a threaded search routine and a `TIEParser` callback pulling `<a href>` anchors. It is a preserved archive, discontinued in 2013.
+`sherif-search` queries Google, Yahoo, Bing, Baidu, Lycos and Amfibi, filters by domain and language, and extracts result links. Almost all of it lives in one ~1100-line unit, `USS.pas`, with a threaded search routine and a `TIEParser` callback pulling `<a href>` anchors. It is a preserved archive, discontinued around 2013–2014.
 
 ## When to use this skill
 
@@ -46,9 +46,9 @@ guide disagree, the guide wins and this file should be corrected in the same pul
    `git symbolic-ref refs/remotes/origin/HEAD` (strip `refs/remotes/origin/`; fall back to `main`),
    then read the diff with `git diff <default>...HEAD` and the file list with
    `git diff <default>...HEAD --name-only`.
-2. **Read whole files, not just hunks.** A hunk cannot show a layering violation, a missing
-   test, or a duplicated helper. Open every changed file in full, plus the files it imports
-   from the layer below.
+2. **Read whole files, not just hunks.** A hunk cannot show a broken invariant elsewhere in
+   the unit or a duplicated helper. Open every changed file in full; for a `USS.pas` change,
+   also check the `USS.dfm` object of every control the change names.
 3. **Check the change set as a unit** — not only the code. A change that alters behaviour,
    configuration, or architecture is incomplete without its changelog entry and its
    documentation update, and that omission is a finding in its own right.

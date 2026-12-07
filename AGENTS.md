@@ -4,7 +4,7 @@ This file provides guidance to AI coding agents (Claude Code, Codex, Cursor, Git
 
 ## What this is
 
-Sherif Search is a **discontinued** Windows desktop reconnaissance tool written in **Borland Delphi 7** (Object Pascal), preserved as a historical reference (~2013–2014). It harvests and deduplicates URLs across six search engines and brute-forces admin directory paths against a target URL. See `README.md` for the full feature list and `.github/copilot-instructions.md` for an equivalent assistant briefing.
+Sherif Search is a **discontinued** Windows desktop reconnaissance tool written in **Borland Delphi 7** (Object Pascal), preserved as a historical reference (~2013–2014). It harvests and deduplicates URLs across six search engines and brute-forces admin directory paths against a target URL. See `README.md` for the full feature list.
 
 ## Build / run
 
