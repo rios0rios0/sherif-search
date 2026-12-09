@@ -22,6 +22,13 @@ Exceptions are acceptable depending on the circumstances (critical bug fixes tha
 
 ## [Unreleased]
 
+## [2.4.3] - 2026-12-09
+
+### Changed
+
+- refreshed `AGENTS.md`, `.github/copilot-instructions.md` and `.github/skills/code-review/SKILL.md` to stop calling the Copilot file an equivalent briefing, to match the naming style `USS.pas` actually uses, to note the Windows-1252 encoding of `USS.pas` for Copilot, to date the discontinuation around 2013–2014, and to replace the generic layering advice in the review steps with the `USS.pas`/`USS.dfm` cross-check
+- updated the shared ignore rules of `rios0rios0/pipelines` in `.gitignore`
+
 ## [2.4.2] - 2026-11-04
 
 ### Changed
