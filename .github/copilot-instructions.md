@@ -12,12 +12,13 @@ Sherif Search is a **discontinued** Windows desktop application built in **Borla
 sherif-search/
 ├── .changes/unreleased/          # chlog changelog fragments
 ├── .github/
+│   ├── CODEOWNERS                # Code owners for every path
 │   ├── copilot-instructions.md   # This file
 │   ├── skills/code-review/       # Repository code-review skill
 │   └── workflows/                # PR checks, Claude review and mention
 ├── Imgs/
 │   └── Icon.ico                  # Application icon (magnifying glass)
-├── .gitignore                    # Java/Maven template; does not exclude Delphi build output
+├── .gitignore                    # Generated pipelines block + Java/Maven template; does not exclude Delphi build output
 ├── AGENTS.md                     # Shared coding-agent guidance (companion to this file)
 ├── CHANGELOG.md                  # Release history (generated from chlog fragments)
 ├── CLAUDE.md                     # Imports AGENTS.md for Claude Code
@@ -41,7 +42,7 @@ sherif-search/
   - `ThreadSearch` — threaded multi-engine search with engine-specific URL construction
   - `IPrsrAnchor` — `TIEParser` callback for extracting `<a href>` anchors from HTML
   - `btnscanClick` — admin directory brute-force scanner
-  - `Concat` — HTTP GET + status check per admin path
+  - `Concat` — Indy `TIdHTTP.Get` per admin path; classifies the HTTP status via `CheckUrl` only when the GET raises
   - `SaveListViewToFile` — binary serialisation of ListView data
   - String list CRUD handlers (Add / Modify / Remove / Clear / Save / Load)
 - **`USS.dfm`** — Delphi Form Definition: describes all visual components, positions, and properties.
