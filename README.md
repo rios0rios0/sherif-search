@@ -80,7 +80,7 @@ USS.pas            # Main unit (~1100 lines) containing all application logic:
                    #   - ThreadSearch: threaded multi-engine search with URL construction
                    #   - IPrsrAnchor: HTML parser callback for anchor extraction
                    #   - btnscanClick: admin directory brute-force scanner
-                   #   - Concat: HTTP GET + status check per admin path
+                   #   - Concat: HTTP GET per admin path; status check via CheckUrl when the GET raises
                    #   - SaveListViewToFile: binary serialization of ListView data
                    #   - String list CRUD (Add/Modify/Remove/Clear/Save/Load)
 USS.dfm            # Form definition (643x643, fixed border, custom icon)

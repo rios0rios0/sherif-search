@@ -12,7 +12,7 @@ There is **no CLI build, package manager, or compile step in CI**. The project c
 
 - Build: open `SS.dpr` in Delphi 7 (or a compatible Embarcadero RAD Studio), then **Ctrl+F9**. Requires the `IEParser` and `Indy` component packages installed in the IDE.
 - Run: `SS.exe` on Windows with internet access.
-- Clean: `Clear.bat` deletes Delphi intermediates (`*.dcu`, `*.opt`, `*.dof`, etc.). Never commit compiled output (`SS.exe` or anything `Clear.bat` deletes); `.gitignore` is a Java template and does not exclude it.
+- Clean: `Clear.bat` deletes Delphi intermediates (`*.dcu`, `*.opt`, `*.dof`, etc.). Never commit compiled output (`SS.exe` or anything `Clear.bat` deletes); `.gitignore` (a generated pipelines block plus a Java/Maven template) does not exclude it.
 - Tests: none exist. There is no test framework — verification is manual on Windows.
 
 ## Architecture
